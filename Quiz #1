@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double balance;
+    int N;
+    cout<<"Enter Initial Balance: ";
+    cin >> balance;
+    cout<<"Enter Number of Months: ";
+    cin >> N;
+
+    double deposit;
+
+    for (int i = 0; i < N; i++) {
+        cout<<"Enter the balance to be deposit:";
+        cin >> deposit;
+        balance += deposit;
+        balance += balance * 0.03;
+
+        if (balance < 70) {
+            cout << "Warning: Low Balance" << endl;
+        } else {
+            cout << "Balance OK" << endl;
+        }
+    }
+
+    cout << "Final Balance: " << balance << endl;
+
+    return 0;
+}
